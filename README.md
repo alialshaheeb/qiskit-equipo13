@@ -15,8 +15,6 @@ Track 1 computes the potential energy surface (PES) of H₂. We feed 8 points of
 3-qubit split-operator circuit (Track 3) that simulates the nuclei moving: the bond vibrates,
 and with enough energy, it breaks.
 
-> ⚠️ Still to confirm with BasQ mentors: which category this competes in (Track 1, Track 3 or own challenge).
-
 ## Quick start
 
 ```bash
