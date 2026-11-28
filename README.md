@@ -4,6 +4,15 @@
 
 Everything is in one notebook: **[`lithium_battery_bonds_VQE.ipynb`](lithium_battery_bonds_VQE.ipynb)**. It computes every result and plot itself; no other files are needed.
 
+Extension (in Spanish, not run yet): **[`LiH_LiF_campo_electrico_VQE.ipynb`](LiH_LiF_campo_electrico_VQE.ipynb)** is self-contained and compares LiH and LiF with one method for both (6-31G, CASSCF orbitals, UCCSD, 2 and 6 qubits). It has four sections:
+
+1. The two energy curves.
+2. How those curves change on real IBM hardware (`TRUE_Hardware = False` by default).
+3. Both molecules under the same uniform fields (0.44–2.0 V/Å, both directions), with critical fields and a stability comparison.
+4. What carries over to the application deliverable.
+
+An appendix compares ansätze.
+
 | Part | Level | Result (simulation, STO-3G) |
 |---|---|---|
 | A · HeH⁺ energy curve | Beginner | VQE = exact along the whole curve, on 2 qubits after symmetry tapering |
