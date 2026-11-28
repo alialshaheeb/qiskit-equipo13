@@ -1,18 +1,13 @@
-# secrets — never commit tokens
+# secrets: never commit IBM tokens
 .env
 *.env
 qiskit-ibm.json
-**/credentials*.json
 
-# python
+# python / jupyter
 __pycache__/
-*.pyc
-.pytest_cache/
+.ipynb_checkpoints/
 .venv/
 venv/
-
-# notebooks
-.ipynb_checkpoints/
 
 # OS / editors
 .DS_Store
