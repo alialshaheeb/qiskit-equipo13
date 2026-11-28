@@ -1,5 +1,5 @@
 # Tested with these versions. If the event environment has different ones, change the pins
-# and re-run `pytest -q`.
+# and re-run `pytest -q` and the track1 notebooks.
 qiskit==2.6.2
 qiskit-aer==0.18.4
 qiskit-ibm-runtime==0.52.1
@@ -8,3 +8,9 @@ scipy>=1.13
 matplotlib>=3.8
 pytest>=8
 nbstripout>=0.7
+
+# Track 1 (chemistry) — same stack as the official BasQ tutorial
+qiskit-nature==0.8.0
+qiskit-algorithms==0.4.0
+pyscf==2.15.1        # hard to install on native Windows: use the qCentroid IDE, WSL, Linux or macOS
+pandas>=2.0

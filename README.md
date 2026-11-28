@@ -1,3 +1,12 @@
+# Team 13 · Qiskit Fall Fest Madrid 2026
+
+This repo has two parts:
+
+- **`track1/`: the official BasQ challenge 1 (quantum chemistry).** Beginner: the HeH⁺ energy curve. Intermediate: LiH with fewer quantum resources. Start with `track1/README.md`.
+- **Everything else: the Track 1 + Track 3 prototype** (H₂ bond vibration), described below.
+
+---
+
 # H₂ in motion: from a VQE energy curve to bond vibration on qubits
 
 **Qiskit Fall Fest Madrid 2026 · Track 1 + Track 3 combined prototype**
@@ -12,7 +21,7 @@ and with enough energy, it breaks.
 
 ```bash
 pip install -r requirements.txt
-pytest -q                      # 15 tests, ~2 s — must pass before anything goes to hardware
+pytest -q tests                # 15 tests, ~2 s — must pass before anything goes to hardware
 python -m src.pes              # writes data/pes_exact.json (the 8 grid energies)
 python -m src.reference        # reproduces the guide's numbers (panels 1–4)
 python -m src.figures          # figures/overview.png (4-panel figure, ideal simulation)
