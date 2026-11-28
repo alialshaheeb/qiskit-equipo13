@@ -1,0 +1,10 @@
+# Tested with these versions. If the event environment has different ones, change the pins
+# and re-run `pytest -q`.
+qiskit==2.6.2
+qiskit-aer==0.18.4
+qiskit-ibm-runtime==0.52.1
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+pytest>=8
+nbstripout>=0.7
