@@ -1,0 +1,13 @@
+﻿,espacio,métrica,LiH,LiF,más_estable,cociente_LiF_LiH
+0,2q,campo crítico hacia el Li (V/Å),2.350,3.125,LiF,1.330
+1,2q,campo crítico opuesto (V/Å),1.484,1.791,LiF,1.206
+2,2q,campo crítico del sentido más peligroso (V/Å),1.484,1.791,LiF,1.206
+3,2q,barrera = punto cero hacia el Li (V/Å),2.231,2.958,LiF,1.326
+4,2q,"energía de rotura a 0.44 V/Å, peor sentido (eV)",1.199,3.175,LiF,2.647
+5,2q,"fracción de D_e(0) que queda a 1 V/Å, peor sentido (%)",18.525,49.830,LiF,2.690
+6,6q,campo crítico hacia el Li (V/Å),2.400,3.100,LiF,1.292
+7,6q,campo crítico opuesto (V/Å),1.453,1.850,LiF,1.273
+8,6q,campo crítico del sentido más peligroso (V/Å),1.453,1.850,LiF,1.273
+9,6q,barrera = punto cero hacia el Li (V/Å),2.247,2.957,LiF,1.316
+10,6q,"energía de rotura a 0.44 V/Å, peor sentido (eV)",1.240,3.304,LiF,2.664
+11,6q,"fracción de D_e(0) que queda a 1 V/Å, peor sentido (%)",19.884,56.061,LiF,2.819

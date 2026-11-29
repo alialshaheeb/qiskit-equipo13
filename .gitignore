@@ -8,6 +8,11 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+# venv created in the repo root
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
 
 # OS / editors
 .DS_Store

@@ -1,0 +1,12 @@
+﻿molécula,LiH,LiF
+"R_e, VQE 2q (Å)",1.673,1.564
+"ω_e, VQE 2q (cm⁻¹)",1273.660,1008.312
+"D_e sin campo, 2q (eV)",1.824,3.885
+"dipolo en R_e, 2q (D)",5.647,6.483
+CZ del circuito de hardware,2.000,2.000
+"error medio, chip ruidoso (mHa)",6.608,14.676
+"error medio, + ZNE (mHa)",4.987,10.582
+"error medio, QPU mitigado (mHa)",NaN,NaN
+"campo crítico hacia el Li, 2q (V/Å)",2.350,3.125
+"campo crítico opuesto, 2q (V/Å)",1.484,1.791
+sentido más peligroso / campo interfacial,3.374,4.070

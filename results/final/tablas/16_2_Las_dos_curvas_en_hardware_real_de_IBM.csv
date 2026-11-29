@@ -1,0 +1,5 @@
+﻿,molécula,espacio,qubits,terminos_Pauli,grupos_medida,parametros,CZ,profundidad,fidelidad_estimada,disparos_precision_quimica
+0,LiH,2q,2,9,4,3,2,11,0.9922,27243
+1,LiH,6q,6,319,70,15,643,1706,0.0809,3732228
+2,LiF,2q,2,9,4,3,2,11,0.9922,2
+3,LiF,6q,6,325,70,26,1342,3553,0.0053,3943785

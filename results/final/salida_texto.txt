@@ -1,0 +1,68 @@
+--- celda 6 · Funciones auxiliares
+funciones listas
+
+--- celda 8 · Comprobaciones antes de usarlo (para las dos moléculas)
+--- LiH en 1.6 Å
+1) origen    : ΔE_HF = 3.6e-15 Ha · ΔE_exacto(2q) = 1.8e-15 · ΔE_exacto(6q) = -1.1e-10 Ha   (deben ser ~0)
+2) signo     : dE/dF = +2.33629 u.a. · −μ_HF = +2.33629 u.a. (deben coincidir) · μ exacto 2q = -5.55 D (negativo = Li⁺X⁻; experimento |μ| = 5.88 D)
+3) qubits    : 2 qubits + constantes = -8.04367267 Ha · exacto = -8.04367267 Ha
+4) FastUCCSD : solapamiento con el circuito de Qiskit = 1.0000000000 (6 qubits, 15 parámetros)
+   VQE 2q: E − exacto = 1.78e-12 mHa · μ_VQE − μ_exacto = +1.7e-09 D
+   VQE 6q: E − exacto = 0.00e+00 mHa · μ_VQE − μ_exacto = -6.5e-09 D
+--- LiF en 1.564 Å
+1) origen    : ΔE_HF = -5.7e-14 Ha · ΔE_exacto(2q) = -4.3e-14 · ΔE_exacto(6q) = 1.2e-12 Ha   (deben ser ~0)
+2) signo     : dE/dF = +2.56393 u.a. · −μ_HF = +2.56393 u.a. (deben coincidir) · μ exacto 2q = -6.52 D (negativo = Li⁺X⁻; experimento |μ| = 6.284 D)
+3) qubits    : 2 qubits + constantes = -106.97318145 Ha · exacto = -106.97318145 Ha
+4) FastUCCSD : solapamiento con el circuito de Qiskit = 1.0000000000 (6 qubits, 26 parámetros)
+   VQE 2q: E − exacto = 0.00e+00 mHa · μ_VQE − μ_exacto = +7.3e-13 D
+   VQE 6q: E − exacto = 4.13e-02 mHa · μ_VQE − μ_exacto = +3.0e-05 D
+
+--- celda 13 · 1 · Curvas de energía de LiH y LiF
+LiH: 27 distancias en 147 s · Hartree-Fock no convergido en 0 puntos
+LiF: 25 distancias en 353 s · Hartree-Fock no convergido en 0 puntos
+
+--- celda 13 · 1 · Curvas de energía de LiH y LiF
+LiH: R_e = 1.673 Å, ω_e = 1274 cm⁻¹, punto cero = 79 meV (2 qubits; se usan en la sección 3)
+LiF: R_e = 1.564 Å, ω_e = 1008 cm⁻¹, punto cero = 63 meV (2 qubits; se usan en la sección 3)
+
+--- celda 16 · 2 · Las dos curvas en hardware real de IBM
+ε_CZ mediano de fake_fez: 3.90e-03 · fidelidad estimada ≈ (1 − ε_CZ)^CZ (solo puertas de 2 qubits, optimista)
+
+--- celda 20 · 2.3 · QPU real (solo con `TRUE_Hardware = True`)
+raw: job id dc5t3gqnj2vs73dm0ip0  (guárdalo en HW_JOB_IDS)
+mitigated: job id dc5t3jqnj2vs73dm0is0  (guárdalo en HW_JOB_IDS)
+
+--- celda 23 · 3 · LiH y LiF bajo un campo eléctrico uniforme
+LiH, 0.44 V/Å hacia el Li: 154 s
+LiH, 1.00 V/Å hacia el Li: 168 s
+LiH, 1.50 V/Å hacia el Li: 155 s
+LiH, 2.00 V/Å hacia el Li: 125 s
+LiH, 0.44 V/Å opuesto: 128 s
+LiH, 1.00 V/Å opuesto: 170 s
+LiH, 1.50 V/Å opuesto: 142 s
+LiH, 2.00 V/Å opuesto: 164 s
+LiF, 0.44 V/Å hacia el Li: 184 s
+LiF, 1.00 V/Å hacia el Li: 168 s
+LiF, 1.50 V/Å hacia el Li: 132 s
+LiF, 2.00 V/Å hacia el Li: 114 s
+LiF, 0.44 V/Å opuesto: 200 s
+LiF, 1.00 V/Å opuesto: 178 s
+LiF, 1.50 V/Å opuesto: 162 s
+LiF, 2.00 V/Å opuesto: 201 s
+
+--- celda 28 · 3.3 · ¿Con qué campo se rompe cada enlace?
+LiH 2q hacia el Li: campo crítico 2.35 V/Å (265 s)
+LiH 2q opuesto: campo crítico 1.48 V/Å (222 s)
+LiH 6q hacia el Li: campo crítico 2.40 V/Å (908 s)
+LiH 6q opuesto: campo crítico 1.45 V/Å (569 s)
+LiF 2q hacia el Li: campo crítico 3.12 V/Å (689 s)
+LiF 2q opuesto: campo crítico 1.79 V/Å (417 s)
+LiF 6q hacia el Li: campo crítico 3.10 V/Å (578 s)
+LiF 6q opuesto: campo crítico 1.85 V/Å (974 s)
+
+--- celda 31 · 3.4 · ¿Cuál es más estable frente al campo?
+2q: el LiF es más estable en 6 de 6 métricas, el LiH en 0.
+6q: el LiF es más estable en 6 de 6 métricas, el LiH en 0.
+
+--- celda 39 · Referencias
+tiempo total: 230.0 min

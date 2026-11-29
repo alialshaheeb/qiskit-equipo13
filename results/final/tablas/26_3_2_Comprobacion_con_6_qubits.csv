@@ -1,0 +1,13 @@
+﻿,molécula,sentido,campo_V_A,modelo,R_min,rotura_eV,De_eV,vqe_err_max_mHa,puntos_fuera_de_precision_quimica
+0,LiH,sin campo,0.0,2q,1.673,1.824,1.824,0.000,0
+1,LiH,sin campo,0.0,6q,1.676,1.863,1.863,0.000,0
+2,LiH,hacia el Li,1.0,2q,1.763,1.918,0.476,0.000,0
+3,LiH,hacia el Li,1.0,6q,1.766,1.928,0.519,0.000,0
+4,LiH,opuesto,1.0,2q,1.767,0.338,0.338,0.021,0
+5,LiH,opuesto,1.0,6q,1.748,0.371,0.371,0.017,0
+6,LiF,sin campo,0.0,2q,1.588,3.885,3.885,0.248,0
+7,LiF,sin campo,0.0,6q,1.584,4.042,4.042,3.395,1
+8,LiF,hacia el Li,1.0,2q,1.665,2.716,0.756,0.000,0
+9,LiF,hacia el Li,1.0,6q,1.638,2.722,0.768,0.078,0
+10,LiF,opuesto,1.0,2q,1.545,1.936,1.936,0.412,0
+11,LiF,opuesto,1.0,6q,1.545,2.265,2.265,1.613,1
